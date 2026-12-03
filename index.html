@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Тортики & Тістечка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Тортики <span>&amp;</span> Тістечка</h1>
+  </header>
+
+  <main class="page">
+    <input type="radio" name="category" id="cat-all" checked>
+    <input type="radio" name="category" id="cat-pie">
+    <input type="radio" name="category" id="cat-roll">
+    <input type="radio" name="category" id="cat-cheesecake">
+    <input type="radio" name="category" id="cat-pastry">
+    <input type="radio" name="category" id="cat-cake">
+
+    <aside class="filters">
+      <div class="calories-box">
+        <p class="calories-title">Калорії у порції</p>
+        <div class="fake-slider">
+          <span class="dot left"></span>
+          <span class="dot right"></span>
+        </div>
+        <p class="calories-range">Від 0 до 400 кКал</p>
+      </div>
+
+      <div class="filter-buttons">
+        <label for="cat-pie">Пиріг</label>
+        <label for="cat-roll">Рулет</label>
+        <label for="cat-cheesecake">Сирники</label>
+        <label for="cat-pastry">Тістечко</label>
+        <label for="cat-cake">Торт</label>
+        <label for="cat-all" class="reset-btn">Скинути фільтр</label>
+      </div>
+    </aside>
+
+    <section class="gallery">
+      <article class="card cake">
+        <div class="card-top">
+          <img src="https://static.espreso.tv/uploads/photobank/301000_302000/301863_cream-cake2_gettyimages_new_960x380_0.webp" alt="Торт Сметанковий">
+          <div class="card-info">
+            <span class="type">Торт:</span>
+            <h2 class="title">Сметанковий</h2>
+          </div>
+        </div>
+        <div class="card-bottom">Калорії у порції 265 кКал</div>
+      </article>
+
+      <article class="card pastry">
+        <div class="card-top">
+          <img src="https://torts.ua/wp-content/uploads/2023/02/%D0%9C%D0%B0%D1%84%D1%96%D0%BD-%D0%9F%D1%80%D1%8F%D0%B6%D0%B5%D0%BD%D0%B5-%D0%BC%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE-min.jpg" alt="Тістечко Мафін">
+          <div class="card-info">
+            <span class="type">Тістечко:</span>
+            <h2 class="title">Мафін</h2>
+          </div>
+        </div>
+        <div class="card-bottom">Калорії у порції 305 кКал</div>
+      </article>
+
+      <article class="card cheesecake">
+        <div class="card-top">
+          <img src="https://static.tildacdn.com/tild3663-3431-4536-a533-353163343966/4.jpg" alt="Сирники Три ягоди">
+          <div class="card-info">
+            <span class="type">Сирники:</span>
+            <h2 class="title">Три ягоди</h2>
+          </div>
+        </div>
+        <div class="card-bottom">Калорії у порції 450 кКал</div>
+      </article>
+
+      <article class="card cake">
+        <div class="card-top">
+          <img src="https://novyny.live/cdn-cgi/imagedelivery/4_JwVYxosZqzJ7gIDJgTLA/077e8eee-faef-491d-9fad-9a9fa468ad00/800" alt="Торт Смачний">
+          <div class="card-info">
+            <span class="type">Торт:</span>
+            <h2 class="title">Смачний</h2>
+          </div>
+        </div>
+        <div class="card-bottom">
